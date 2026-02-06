@@ -1,0 +1,49 @@
+ai-resume-app/
+├── public/                     # Static files (images, icons, fonts)
+│   ├── templates/              # Prebuilt HTML/CSS resume templates
+│   ├── icons/
+│   └── fonts/
+│
+├── src/
+│   ├── pages/                  # Next.js pages (frontend routes)
+│   │   ├── index.tsx           # Home / Landing page
+│   │   ├── upload.tsx          # Upload or paste resume
+│   │   ├── templates.tsx       # Select template
+│   │   ├── preview.tsx         # Preview AI-optimized resume + cover letter
+│   │   ├── about.tsx
+│   │   ├── contact.tsx
+│   │   └── _app.tsx            # Next.js App wrapper
+│   │
+│   ├── components/             # Reusable components
+│   │   ├── Header.tsx
+│   │   ├── Footer.tsx
+│   │   ├── ResumeForm.tsx
+│   │   ├── TemplateCard.tsx
+│   │   └── PDFViewer.tsx
+│   │
+│   ├── styles/                 # Global & module CSS / Tailwind config
+│   │   ├── globals.css
+│   │   └── tailwind.config.js
+│   │
+│   ├── lib/                    # Helper functions / AI / file utils
+│   │   ├── aiClient.ts         # Handles Hugging Face API or self-hosted AI calls
+│   │   ├── fileParser.ts       # Parse PDF/DOCX to text
+│   │   └── pdfGenerator.ts     # Convert AI output to PDF
+│   │
+│   ├── hooks/                  # Custom React hooks
+│   │   └── useResume.ts
+│   │
+│   ├── context/                # React Contexts (optional for state)
+│   │   └── ResumeContext.tsx
+│   │
+│   └── api/                    # Backend API routes (Next.js serverless)
+│       ├── optimize.ts         # POST: resume + job desc → AI → return text
+│       └── templates.ts        # GET: template list / data
+│
+├── package.json
+├── package-lock.json
+├── tsconfig.json               # TypeScript configuration
+├── next.config.js
+├── tailwind.config.js
+└── README.md
+
